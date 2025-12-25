@@ -1,0 +1,5 @@
+- name: Install utility using role
+  hosts: all
+  become: yes
+  roles:
+    - install_util

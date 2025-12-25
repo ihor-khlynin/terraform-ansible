@@ -1,0 +1,22 @@
+# ------------------------------
+# Terraform
+# ------------------------------
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/terraform.tfvars
+terraform/crash.log
+terraform/crash.*.log
+
+# ------------------------------
+# Ansible
+# ------------------------------
+ansible/*.retry
+ansible/*.log
+ansible/__pycache__/
+ansible/*.pyc
+ansible/inventory.yml
+ansible/ansible.cfg
+ansible/*.vault
+
+.vscode/

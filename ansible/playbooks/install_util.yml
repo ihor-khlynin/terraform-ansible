@@ -1,0 +1,7 @@
+- name: Install utility on all VMs
+  hosts: all
+  become: true
+  roles:
+    - role: util_installer
+      vars:
+        package_name: htop

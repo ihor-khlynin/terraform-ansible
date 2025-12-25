@@ -1,0 +1,4 @@
+- name: Install utility
+  ansible.builtin.package:
+    name: "{{ package_name }}"
+    state: present
